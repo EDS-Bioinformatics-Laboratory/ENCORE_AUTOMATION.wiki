@@ -9,7 +9,7 @@
 
 [home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/Home
 [history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/ENCORE-Version-History
-[credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
-[license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
-[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/How-to-cite
-[Contact]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/contact
+[credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/Credits
+[license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/License
+[cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/How-to-cite
+[Contact]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/contact
