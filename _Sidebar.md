@@ -7,8 +7,8 @@
 * [How to cite][cite]
 * [Contact][contact]
 
-[home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Home
-[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/ENCORE-Version-History
+[home]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/Home
+[history]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE_AUTOMATION/wiki/ENCORE-Version-History
 [credits]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/Credits
 [license]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/License
 [cite]: https://github.com/EDS-Bioinformatics-Laboratory/ENCORE/wiki/How-to-cite
