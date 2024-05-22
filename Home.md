@@ -4,5 +4,5 @@ Outcomes of computational approaches are occasionally often  difficult to reprod
 
 ENCORE is agnostic to the type of computational project, data, programming language, and ICT infrastructure and does not depend on any software tool. ENCORE improved reproducibility and transparency of computational projects in our group. 
 
-This **ENCORE AUTOMATION** repository contains scripts to automate certain aspects of ENCORE. Currently, it provides two scripts to automatically setup an ENCORE project
+This **ENCORE AUTOMATION** repository contains scripts to automate certain aspects of ENCORE. Currently, it provides scripts to automatically setup an ENCORE project
 
