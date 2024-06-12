@@ -11,6 +11,7 @@ ENCORE template for repertoire sequencing ([AIRRseq](https://www.antibodysociety
 
 1. It will pull the latest version of the ENCORE template from its Git repository
 1. The directory "ENCORE" is renamed to the name of the project (the sequence run)
+1. It pulls the RESEDA repository and create a branch for this specific dataset. Next it adds the RESEDA code to the \Processing directory of the ENCORE directory.
 1. The ".git" sub directory is removed
 1. In the Processing directory the name of computation is renamed to the "outdir" that is specified in config.yml
 1. All the README files are filled out and placed in the corresponding FSS directory (templates are located in the "templates" directory)
